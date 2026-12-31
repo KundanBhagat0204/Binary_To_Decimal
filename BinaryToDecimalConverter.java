@@ -7,13 +7,11 @@ class Main
         Scanner scn = new Scanner(System.in);
 
         System.out.println("Enter a Binary Number : ");
-        // input a binary number
+        
         long binaryNumber = scn.nextLong();
 
-        // calling the method BinaryToDecimal and storing it in decimalNumber
         long decimalNumber = BinaryToDecimal(binaryNumber);
 
-        // printing the values of binary and decimal equivalent
         System.out.println("Binary Number : " + binaryNumber);
         System.out.println("Decimal Number Equivalent : " + decimalNumber);
 
@@ -25,7 +23,6 @@ class Main
         long lastDigit;
         int power = 0;
 
-        // binary to decimal conversion
         while(binaryNum > 0)
         {
             // getting the rightmost digit after every division by 10
